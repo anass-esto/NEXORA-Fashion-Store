@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Wear The Future</title>
+
+    <link rel="stylesheet" href="project.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="#" class="brand">
+            <span>NEXORA</span>
+    </a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-button" id="cartButton">
+        BAG <span id="cartCount">0</span>
+    </button>
+
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+</header>
+
+
+<main>
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">NEXORA COLLECTION / 2026</span>
+
+            <h1>
+                WEAR<br>
+                THE <span>FUTURE.</span>
+            </h1>
+
+            <p>
+                Minimal design. Maximum identity.
+                Discover a new perspective on everyday streetwear.
+            </p>
+
+            <a href="#shop" class="hero-button">
+                EXPLORE COLLECTION ↗
+            </a>
+
+            <div class="hero-bottom">
+                <span>01 — 20 PRODUCTS</span>
+                <span>DESIGNED TO STAND OUT.</span>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85"
+                alt="Fashion collection">
+            <div class="image-label">NEXORA / EDITION 001</div>
+        </div>
+
+    </section>
+
+
+    <section class="collection-intro">
+        <span>NEW SEASON / NEW ENERGY</span>
+        <h2>LESS, BUT BETTER.</h2>
+        <p>Clothing that speaks without saying a word.</p>
+    </section>
+
+
+    <section class="shop section" id="shop">
+
+        <div class="shop-heading">
+
+            <div>
+                <span class="section-label">THE NEXORA STORE</span>
+                <h2>Latest <span>collection.</span></h2>
+            </div>
+
+            <span class="product-total">20 PRODUCTS</span>
+
+        </div>
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="tops">TOPS</button>
+            <button class="filter-btn" data-filter="bottoms">BOTTOMS</button>
+            <button class="filter-btn" data-filter="outerwear">OUTERWEAR</button>
+            <button class="filter-btn" data-filter="accessories">ACCESSORIES</button>
+
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Essential white T-shirt" loading="lazy">
+                    
+                    <span class="product-tag">BESTSELLER</span>
+                    <button class="add-button" data-product="0">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Essential Tee</h3><p>WHITE / COTTON</p></div>
+                    <span class="price">€29</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=85" alt="Graphic T-shirt" loading="lazy">
+                    
+                    <button class="add-button" data-product="1">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Graphic Tee</h3><p>GREY / OVERSIZED</p></div>
+                    <span class="price">€35</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="outerwear">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=85" alt="Black jacket" loading="lazy">
+                    
+                    <span class="product-tag">NEW</span>
+                    <button class="add-button" data-product="2">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Urban Jacket</h3><p>BLACK / PREMIUM</p></div>
+                    <span class="price">€89</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="bottoms">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85" alt="Denim jeans" loading="lazy">
+                    
+                    <button class="add-button" data-product="3">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Classic Denim</h3><p>BLUE / RELAXED</p></div>
+                    <span class="price">€59</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85" alt="Grey hoodie" loading="lazy">
+                    
+                    <button class="add-button" data-product="4">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Core Hoodie</h3><p>GREY / OVERSIZED</p></div>
+                    <span class="price">€65</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="bottoms">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85" alt="Casual trousers" loading="lazy">
+                    
+                    <button class="add-button" data-product="5">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Relaxed Pants</h3><p>BLACK / LOOSE FIT</p></div>
+                    <span class="price">€55</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="outerwear">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85" alt="Minimal coat" loading="lazy">
+                    
+                    <button class="add-button" data-product="6">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Minimal Coat</h3><p>CHARCOAL / MODERN</p></div>
+                    <span class="price">€110</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=85" alt="Fashion shirt" loading="lazy">
+                    
+                    <button class="add-button" data-product="7">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Daily Shirt</h3><p>NEUTRAL / REGULAR</p></div>
+                    <span class="price">€39</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=900&q=85" alt="Black cap" loading="lazy">
+                    
+                    <button class="add-button" data-product="8">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Signature Cap</h3><p>BLACK / NEXORA</p></div>
+                    <span class="price">€25</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="bottoms">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Streetwear cargo look" loading="lazy">
+                    
+                    <button class="add-button" data-product="9">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Street Cargo</h3><p>GREY / STREET FIT</p></div>
+                    <span class="price">€69</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="outerwear">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=900&q=85" alt="Dark outerwear" loading="lazy">
+                    
+                    <button class="add-button" data-product="10">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Night Layer</h3><p>BLACK / PREMIUM</p></div>
+                    <span class="price">€79</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85" alt="Black backpack" loading="lazy">
+                    
+                    <button class="add-button" data-product="11">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Daily Backpack</h3><p>BLACK / ESSENTIAL</p></div>
+                    <span class="price">€49</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=85" alt="Black T-shirt" loading="lazy">
+                    
+                    <button class="add-button" data-product="12">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Shadow Tee</h3><p>BLACK / OVERSIZED</p></div>
+                    <span class="price">€32</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1506629905607-d9f8b4e0d3e8?auto=format&fit=crop&w=900&q=85" alt="Fashion accessory" loading="lazy">
+                    
+                    <button class="add-button" data-product="13">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Urban Essential</h3><p>GREY / LIMITED</p></div>
+                    <span class="price">€39</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=900&q=85" alt="Black sweatshirt" loading="lazy">
+                    
+                    <button class="add-button" data-product="14">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Mono Sweatshirt</h3><p>BLACK / CLEAN FIT</p></div>
+                    <span class="price">€59</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="tops">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?auto=format&fit=crop&w=900&q=85" alt="Relaxed hoodie" loading="lazy">
+                    
+                    <button class="add-button" data-product="15">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Studio Hoodie</h3><p>STONE / RELAXED</p></div>
+                    <span class="price">€72</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="bottoms">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85" alt="Wide leg denim" loading="lazy">
+                    
+                    <button class="add-button" data-product="16">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Wide Leg Denim</h3><p>WASHED BLUE / WIDE</p></div>
+                    <span class="price">€64</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="outerwear">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=900&q=85" alt="Utility vest" loading="lazy">
+                    
+                    <button class="add-button" data-product="17">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Utility Vest</h3><p>DARK GREY / UTILITY</p></div>
+                    <span class="price">€75</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=85" alt="Black tote bag" loading="lazy">
+                    
+                    <button class="add-button" data-product="18">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Everyday Tote</h3><p>BLACK / CANVAS</p></div>
+                    <span class="price">€29</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="outerwear">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85" alt="Track jacket" loading="lazy">
+                    
+                    <span class="product-tag">NEW</span>
+                    <button class="add-button" data-product="19">ADD TO BAG +</button>
+                </div>
+                <div class="product-info">
+                    <div><h3>Track Jacket</h3><p>BLACK / SPORT</p></div>
+                    <span class="price">€84</span>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section class="about section" id="about">
+
+        <span class="section-label">THE NEXORA PHILOSOPHY</span>
+
+        <h2>
+            STYLE IS NOT<br>
+            ABOUT FOLLOWING.<br>
+            IT'S ABOUT <span>DEFINING.</span>
+        </h2>
+
+        <p>
+            NEXORA represents a new perspective on modern streetwear.
+            Clean designs, confident identity and timeless simplicity.
+        </p>
+
+    </section>
+
+
+    <section class="contact section" id="contact">
+
+        <span class="section-label">GET IN TOUCH</span>
+
+        <h2>MAKE YOUR<br> <span>OWN STATEMENT.</span></h2>
+
+        <p class="contact-copy">Questions, collaborations or just want to say hello? Find NEXORA on our social channels.</p>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/anass-bourbah-699970404/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+            <!-- Replace your-username with your GitHub username. -->
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+            <!-- Replace the placeholder with your Instagram profile URL. -->
+            <a href="https://www.instagram.com/your-username/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+            <!-- Replace 212XXXXXXXXX with your WhatsApp number, including country code. -->
+            <a href="https://wa.me/212XXXXXXXXX" target="_blank" rel="noopener noreferrer">WHATSAPP ↗</a>
+            <!-- Replace the placeholder with your TikTok profile URL. -->
+            <a href="https://www.tiktok.com/@your-username" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- CART PANEL -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+
+    <div class="cart-header">
+        <h2>YOUR BAG</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        Your bag is empty.
+    </div>
+
+    <div class="cart-footer">
+        <div class="total">
+            <span>TOTAL</span>
+            <strong id="cartTotal">€0</strong>
+        </div>
+
+        <button class="checkout-button" id="checkoutButton">
+            CONTINUE TO CHECKOUT
+        </button>
+    </div>
+
+</aside>
+
+
+<footer class="footer">
+
+    <a href="#" class="brand">
+        <img src="nexora-logo.png" alt="">
+        <span>NEXORA</span>
+    </a>
+
+    <p>© 2026 NEXORA. ALL RIGHTS RESERVED.</p>
+
+    <a href="#home">BACK TO TOP ↑</a>
+
+</footer>
+
+<script src="project.js"></script>
+
+</body>
+</html>
